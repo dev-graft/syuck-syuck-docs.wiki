@@ -1,1 +1,1 @@
-Welcome to the syuck-syuck-docs wiki!
+안녕하세요! 데브 그래프트의 Wiki입니다!

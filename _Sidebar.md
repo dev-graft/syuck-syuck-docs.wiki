@@ -1,0 +1,15 @@
+## [:pushpin: 팀 공지사항](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
+- [:straight_ruler: 컨벤션](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [:file_cabinet: 템플릿](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%ED%85%9C%ED%94%8C%EB%A6%BF)
+
+## :rocket: 기획 문서
+
+- [:ledger: 기획서](기획서)
+- [:framed_picture: 스토리 보드](해당-경로에-스토리-보드-링크를-첨부해주세요)
+- [:sunny: UML](UML)
+
+## 기록
+
+- [:briefcase: 회의록 목록](회의록-목록)
+- [:date: 데일리 목록](데일리-목록)
+- [:bulb: 업데이트 목록](업데이트-목록)
