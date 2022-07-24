@@ -5,7 +5,7 @@
 ## :rocket: 기획 문서
 
 - [:ledger: 기획서](기획서)
-- [:framed_picture: 스토리 보드](해당-경로에-스토리-보드-링크를-첨부해주세요)
+- [:framed_picture: 스토리 보드](https://docs.google.com/presentation/d/1392aKKIvSKxyfiNCZAOfTg0ecErclpf-gh8HubsQTVM/edit?usp=sharing)
 - [:sunny: UML](UML)
 
 ## 기록
