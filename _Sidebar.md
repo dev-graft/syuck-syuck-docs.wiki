@@ -5,6 +5,7 @@
 ## :rocket: 기획 문서
 
 - [:ledger: 기획서](기획서)
+  - [📦 프로젝트 구성](프로젝트-구성)
   - [👤 회원](회원)
   - [🛢️ DB구성](DB-구성)
 - [:framed_picture: 스토리 보드](https://docs.google.com/presentation/d/1392aKKIvSKxyfiNCZAOfTg0ecErclpf-gh8HubsQTVM/edit?usp=sharing)
