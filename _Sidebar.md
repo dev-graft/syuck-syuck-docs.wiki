@@ -3,7 +3,7 @@
 - [:file_cabinet: 템플릿](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## :rocket: 기획 문서
-- [📖 api 문서](https://docs.google.com/spreadsheets/d/1y4iIaOgfwUmvs8ywPhSCLDcRiCY4S0Mc6R57-ido25I/edit#gid=0)
+- [📖 api 문서](https://docs.google.com/spreadsheets/d/1y4iIaOgfwUmvs8ywPhSCLDcRiCY4S0Mc6R57-ido25I/edit?usp=sharing)
 - [:framed_picture: 스토리 보드](https://docs.google.com/presentation/d/1392aKKIvSKxyfiNCZAOfTg0ecErclpf-gh8HubsQTVM/edit?usp=sharing)
 - [:art: 피그마](https://www.figma.com/file/IO7AhIE7ooSGjchivP0tfD/syuck-syuck?node-id=44%3A22)
 - [:ledger: 기획서](기획서)
