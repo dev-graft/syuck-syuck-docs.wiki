@@ -5,6 +5,7 @@
 ## :rocket: 기획 문서
 - [📖 api 문서](https://docs.google.com/spreadsheets/d/1y4iIaOgfwUmvs8ywPhSCLDcRiCY4S0Mc6R57-ido25I/edit?usp=sharing)
 - [:framed_picture: 스토리 보드](https://docs.google.com/presentation/d/1392aKKIvSKxyfiNCZAOfTg0ecErclpf-gh8HubsQTVM/edit?usp=sharing)
+- [🗺️   기획서 정리](https://docs.google.com/presentation/d/1f8ddVW_sGsjHxKHbkQKVPbVsgBcao9h8an3eptRFYMs/edit?usp=sharing)
 - [:art: 피그마](https://www.figma.com/file/IO7AhIE7ooSGjchivP0tfD/syuck-syuck?node-id=44%3A22)
 - [:ledger: 기획서](기획서)
   - [📦 프로젝트 구성](프로젝트-구성)
